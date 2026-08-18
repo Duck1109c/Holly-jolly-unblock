@@ -28,6 +28,7 @@
     "cookie": "^0.5.0",
     "fastify": "^4.26.2",
     "keyv-lru-files": "github:holy-unblocker/keyv-lru-files",
+    "lru-cache": "^2.6.3",
     "mime": "^2.5.2",
     "testcafe-hammerhead": "24.5.18",
     "uglify-js": "^3.15.3",
